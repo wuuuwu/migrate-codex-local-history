@@ -1,0 +1,4 @@
+interface:
+  display_name: "迁移 Codex 本地历史"
+  short_description: "安全迁移 Codex 本地聊天、可见任务与工作区文件"
+  default_prompt: "Use $migrate-codex-local-history to safely migrate Codex local chat history and workspaces to this computer."
